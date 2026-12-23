@@ -1,0 +1,6 @@
+﻿  Board.cpp
+C:\Users\admin\Desktop\Magshimim\second year\principles\week7\Ekronot-Ex07-08-tzeelabz1234\Ex7-8Files\Board.cpp(2,10): error C1083: Cannot open include file: 'Piece.h': No such file or directory
+  Source.cpp
+C:\Users\admin\Desktop\Magshimim\second year\principles\week7\Ekronot-Ex07-08-tzeelabz1234\Ex7-8Files\Source.cpp(20,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  stdafx.cpp
+  Generating Code...
